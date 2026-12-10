@@ -1,0 +1,6 @@
+node_modules/
+dist/
+public/runtime/
+.vercel/
+test-results/
+playwright-report/
